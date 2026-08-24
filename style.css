@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    width: 100%;
+    min-height: 100vh;
+    background-color:#ECECEC ;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 40px;
+}
+
+.card{
+    height: fit-content;
+    max-height: 85vh;
+    padding: 35px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+form {
+    display: flex;
+    gap: 10px;
+    width: 600px;
+}
+
+input {
+    flex: 1;
+    height: 42px;
+    padding: 0 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    font-size: 1rem;
+}
+
+h2 {
+    font-size: 2.5rem;
+    color: #333;
+}
+
+form button {
+    background: rgb(83, 83, 230);
+    color: white;
+    padding: 0 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.2s ease;
+}
+
+form button:hover {
+    background: rgb(65, 65, 205);
+}
+
+.smallCard {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    background: #F5F5F5;
+    width: 600px;
+    border-radius: 10px;
+    align-items: center;
+}
+
+.deleteTodo {
+    background: red;
+    color: white;
+    padding: 7px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.deleteTodo:hover {
+    background: darkred;
+}
+
+.mainContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-height: 320px;
+    overflow-y: auto;
+    padding-right: 5px;
+    width: 600px;
+}
+
+.mainContainer::-webkit-scrollbar {
+    width: 6px;
+}
+
+.mainContainer::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 4px;
+}
